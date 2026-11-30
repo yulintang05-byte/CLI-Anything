@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-30",
+  "valid_until": "2026-12-07",
+  "notes": "Snapshot from public trend charts (Tokchart US/worldwide, Revid, Postdom, Anijam). Sound/hashtag lifetimes are ~1-2 weeks; re-verify in TikTok Creative Center before posting. Use sounds only from the in-app library so licensing is handled by the platform.",
+  "sources": [
+    "https://tokchart.com/tiktok-trending-hashtags",
+    "https://tokchart.com/tiktok-trending-sounds/united-states",
+    "https://www.revid.ai/viral-tiktok-songs",
+    "https://www.revid.ai/tiktok-trending-hashtags",
+    "https://postdom.com/blog/tiktok-trends",
+    "https://www.anijam.ai/blog/youtube-shorts-trends/"
+  ],
+  "sounds": [
+    {"title": "A Charlie Brown Thanksgiving", "artist": "Holiday Music & Sounds", "platform": "tiktok", "momentum": "peaking", "videos_per_day": 19067, "fit": ["holiday", "wholesome", "family", "pets"]},
+    {"title": "Original audio", "artist": "glckinthelouie_", "platform": "tiktok", "momentum": "rising", "videos_per_day": 29900, "fit": ["general", "memes"]},
+    {"title": "Original audio", "artist": "harperrosee24", "platform": "tiktok", "momentum": "rising", "videos_per_day": 23800, "fit": ["general", "lifestyle"]},
+    {"title": "My Moon My Man (cover)", "artist": "Finneas", "platform": "tiktok", "momentum": "rising", "total_videos": 943900, "fit": ["aesthetic", "lifestyle", "fashion", "quotes", "edits"]},
+    {"title": "Boom Clap", "artist": "Charli XCX", "platform": "tiktok", "momentum": "rising", "total_videos": 238400, "fit": ["nostalgia", "fashion", "transitions", "edits"]},
+    {"title": "Flower In A Hurricane", "artist": "Tame Impala / SZA / King Gizzard / Justice", "platform": "tiktok", "momentum": "rising", "fit": ["aesthetic", "travel", "edits"]},
+    {"title": "Paper Moon Static", "artist": "Marnie Cusk", "platform": "tiktok", "momentum": "rising", "fit": ["aesthetic", "quotes", "motivation"]},
+    {"title": "Gonna Make You Sweat (Everybody Dance Now)", "artist": "C+C Music Factory", "platform": "tiktok", "momentum": "rising", "fit": ["fitness", "memes", "fails", "sports"]},
+    {"title": "Whatcha Say", "artist": "Jason Derulo", "platform": "tiktok", "momentum": "rising", "videos_per_day": 3800, "fit": ["nostalgia", "memes", "2016"]},
+    {"title": "forget everything", "artist": "PROTZ MARC KEANU", "platform": "tiktok", "momentum": "rising", "videos_per_day": 6400, "fit": ["motivation", "edits", "sports"]},
+    {"title": "Living in the Dark (Evil Larry Version)", "artist": "Myuu", "platform": "tiktok", "momentum": "rising", "fit": ["horror", "storytime", "mystery", "gaming"]},
+    {"title": "Dame Hombro", "artist": "Bulin 47 & Kevin Wai", "platform": "shorts", "momentum": "rising", "fit": ["dance", "pets", "memes", "characters"]},
+    {"title": "Last Christmas (original sound)", "artist": "Wham!", "platform": "tiktok", "momentum": "rising", "fit": ["holiday", "christmas", "lifestyle"]}
+  ],
+  "hashtags": {
+    "evergreen": ["#fyp", "#viral", "#shorts"],
+    "seasonal": ["#christmas", "#holidayseason", "#giftideas", "#cybermonday", "#christmasdecor", "#christmaslights", "#happythanksgiving", "#blackfriday", "#tiktokshopblackfriday"],
+    "rising": ["#marvelrivalsanniversary", "#gta6", "#chatgpt", "#investing", "#skit", "#nba", "#nfl", "#meme", "#nvidia", "#onepunchman", "#2026isthenew2016"],
+    "by_niche": {
+      "gaming": ["#gaming", "#marvelrivals", "#marvelrivalsanniversary", "#gta6", "#gamingclips", "#streamhighlights"],
+      "sports": ["#nba", "#nfl", "#sportsfails", "#highlights"],
+      "finance": ["#investing", "#personalfinance", "#moneytok", "#stocks", "#nvidia"],
+      "tech": ["#chatgpt", "#ai", "#tech", "#nvidia"],
+      "comedy": ["#skit", "#meme", "#friendgroup", "#pov", "#relatable"],
+      "anime": ["#onepunchman", "#anime", "#animeedit"],
+      "motivation": ["#motivation", "#mindset", "#discipline", "#quotes"],
+      "holiday": ["#christmas", "#holidayseason", "#giftideas", "#christmasdecor"],
+      "nostalgia": ["#2026isthenew2016", "#2016", "#throwback"],
+      "pets": ["#pets", "#dogsoftiktok", "#catsoftiktok", "#funnypets"]
+    }
+  },
+  "formats": [
+    {"name": "Friend Group POV skit", "platforms": ["tiktok", "shorts"], "how": "POV of the friend who keeps the group together; each character gets one clear role; 15-30s.", "niches": ["comedy"]},
+    {"name": "Dame Hombro dance swap", "platforms": ["shorts", "tiktok"], "how": "Shoulder pops / shrug choreo, swap in a character, avatar or pet.", "niches": ["pets", "anime", "comedy"]},
+    {"name": "2026 is the new 2016", "platforms": ["tiktok", "shorts", "reels"], "how": "Recreate 2016-era trends (mannequin challenge, bottle flip, old Snapchat filters) or cut nostalgic clips to Whatcha Say / Boom Clap.", "niches": ["nostalgia", "comedy", "memes"]},
+    {"name": "Rank-the-top-moments countdown", "platforms": ["shorts", "tiktok"], "how": "#5 to #1 countdown with on-screen number, best moment last; ideal for stream/sports clip pages.", "niches": ["gaming", "sports", "anime"]},
+    {"name": "Split-screen two versions", "platforms": ["shorts", "tiktok"], "how": "Same thing two ways (expectation vs reality, 2016 vs 2026, cheap vs expensive).", "niches": ["comedy", "finance", "tech", "holiday"]},
+    {"name": "Fail compilation with twist ending", "platforms": ["tiktok", "shorts"], "how": "Fast-cut fails, final clip the subject succeeds; hook in first 1s.", "niches": ["sports", "pets", "gaming"]},
+    {"name": "Holiday gift guide / Black Friday finds", "platforms": ["tiktok", "reels", "shorts"], "how": "3-5 products, price on screen, link in bio or TikTok Shop affiliate tag. Highest-converting format this week.", "niches": ["holiday", "tech", "finance", "lifestyle"]},
+    {"name": "Long-form to Shorts via YouTube Studio clips", "platforms": ["shorts"], "how": "YouTube expanded the Studio clips tool (Nov 12) to turn long-form segments into vertical Shorts that link back to the source video.", "niches": ["gaming", "tech", "finance"]}
+  ],
+  "platform_rules": {
+    "tiktok": {"hashtags_max": 5, "caption_chars": 150, "ideal_seconds": [15, 45], "notes": "3-5 tags: 1 broad + 2 niche + 1-2 trending. Use sound from in-app library; add on-screen keyword text (search indexes it)."},
+    "shorts": {"hashtags_max": 3, "caption_chars": 100, "ideal_seconds": [20, 58], "notes": "First 3 hashtags show above title. Captions, on-screen text and transcript are indexed; put keyword in title."},
+    "reels": {"hashtags_max": 5, "caption_chars": 125, "ideal_seconds": [7, 30], "notes": "Keyword-rich caption beats hashtag stuffing; use trending audio from Reels library."}
+  }
+}
