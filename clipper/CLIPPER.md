@@ -103,3 +103,14 @@ ffmpeg -f lavfi -i "color=c=blue:size=1920x1080:rate=30" \
        -f lavfi -i "sine=frequency=440:sample_rate=44100" \
        -t 30 /root/clipper/test.mp4
 ```
+
+## Trends (viral sounds, hashtags, formats)
+
+Dated trend packs live in `agent-harness/cli_anything/clipper/data/trends_YYYY-MM-DD.json`; the newest pack is used by default. Human-readable reports and the theme-page playbook are in `trends/`.
+
+```bash
+clipper trends show                                   # active pack summary + stale flag
+clipper --json trends kit --platform shorts --niche gaming --hook "Top 5 clutch plays"
+```
+
+`kit` returns platform-capped hashtags (TikTok 5, Shorts 3, Reels 5), sound picks matched to the niche, format ideas and a caption trimmed to the platform limit. Packs expire after about a week (`stale: true`), so refresh them weekly.
