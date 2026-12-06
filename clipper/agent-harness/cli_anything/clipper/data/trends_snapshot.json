@@ -1,0 +1,64 @@
+{
+  "snapshot_date": "2026-12-06",
+  "notes": "Third-party tracker snapshots (Tokchart, Revid, NewEngen, YouTube tag guides). Trends decay in days; refresh weekly. Verify every sound is available in-app (business accounts have a restricted commercial music library).",
+  "sources": [
+    "https://tokchart.com/tiktok-trending-hashtags",
+    "https://tokchart.com/tiktok-trending-sounds/united-states",
+    "https://www.revid.ai/tiktok-trending-hashtags",
+    "https://newengen.com/insights/tiktok-trends/",
+    "https://www.yttags.com/youtube-trending-hashtags-today/"
+  ],
+  "tiktok": {
+    "hashtags": [
+      {"tag": "#spotifywrapped", "growth": "+343%", "niches": ["music", "general"]},
+      {"tag": "#spotifywrapped2026", "growth": "+499%", "niches": ["music", "general"]},
+      {"tag": "#wrapped", "growth": "+322%", "niches": ["music", "general", "recap"]},
+      {"tag": "#vlogmas", "growth": "+492%", "niches": ["lifestyle", "general"]},
+      {"tag": "#vlogmas2026", "growth": "+328%", "niches": ["lifestyle", "general"]},
+      {"tag": "#lunchinmycity", "growth": "+381%", "niches": ["food", "lifestyle"]},
+      {"tag": "#freefirexben10", "growth": "+516%", "niches": ["gaming"]},
+      {"tag": "#christmas", "growth": "rising", "niches": ["general", "lifestyle"]},
+      {"tag": "#booktok", "growth": "rising", "niches": ["books"]},
+      {"tag": "#breakingnews", "growth": "rising", "niches": ["news"]},
+      {"tag": "#newmonth", "growth": "+33%", "niches": ["motivation", "general"]},
+      {"tag": "#yearrecap", "growth": "seasonal", "niches": ["recap", "general"]}
+    ],
+    "sounds": [
+      {"title": "Rockin' Around The Christmas Tree", "artist": "Brenda Lee", "velocity": "+22.6K videos/day", "use": "holiday reveal, festive b-roll"},
+      {"title": "Christmas", "artist": "Axby", "velocity": "+75.4K videos/day", "use": "fastest-growing holiday audio; montages"},
+      {"title": "All I Want for Christmas Is You", "artist": "Mariah Carey", "velocity": "#1 worldwide", "use": "'It's Time' plain-to-festive cut"},
+      {"title": "Last Christmas", "artist": "Wham!", "velocity": "#2 worldwide", "use": "nostalgia, year recap"},
+      {"title": "Gonna Make You Sweat (Everybody Dance Now)", "artist": "C+C Music Factory", "velocity": "most creators (Revid sample)", "use": "hype moments, sports/gaming highlights"},
+      {"title": "Whatcha Say", "artist": "Jason Derulo", "velocity": "top US", "use": "throwback / reaction edits"},
+      {"title": "Elf - Main Title", "artist": "Elf OST", "velocity": "+6.7K videos/day", "use": "cozy holiday storytelling"},
+      {"title": "Coming Up Roses", "artist": "Harry Styles", "velocity": "rising", "use": "romance / aesthetic edits"},
+      {"title": "Famous (I'm the One)", "artist": "Mozzy & Iamsu!", "velocity": "format sound", "use": "'Tries to act nonchalant' throwback cut"},
+      {"title": "Housewife", "artist": "Tate McRae", "velocity": "format sound", "use": "outfit / work reveal"}
+    ],
+    "formats": [
+      {"name": "A Random Day In... year recap", "how": "one ordinary clip per month, labeled by month; best clip-page format for December", "niches": ["recap", "general"]},
+      {"name": "Tries to Act Nonchalant", "how": "cool present clip then hard cut on the beat to old all-in footage", "sound": "Famous (I'm the One)", "niches": ["sports", "gaming", "general"]},
+      {"name": "It's Time", "how": "plain opening, festive reveal on Mariah's cue", "sound": "Mariah Carey 'It's time'", "niches": ["general", "lifestyle"]},
+      {"name": "Paid Me No Mind overthinking", "how": "same line repeated, different emphasis each time; on-screen text about what you overthink", "niches": ["comedy", "relatable"]},
+      {"name": "Zombie outbreak survival stories", "how": "second-person narrated episodic animation, cliffhanger + question each part; label AI content", "niches": ["storytime", "faceless"]},
+      {"name": "Go, Go, Go", "how": "frantic urgency lip-sync; good for limited-time offers", "niches": ["offers", "comedy"]}
+    ]
+  },
+  "youtube_shorts": {
+    "hashtags": [
+      {"tag": "#shorts", "niches": ["general"]},
+      {"tag": "#youtubeshorts", "niches": ["general"]},
+      {"tag": "#shortsfeed", "niches": ["general"]},
+      {"tag": "#viral", "niches": ["general"]},
+      {"tag": "#trending", "niches": ["general"]},
+      {"tag": "#gaming", "niches": ["gaming"]},
+      {"tag": "#music", "niches": ["music"]},
+      {"tag": "#ai", "niches": ["tech", "ai"]},
+      {"tag": "#money", "niches": ["finance"]},
+      {"tag": "#funny", "niches": ["comedy"]},
+      {"tag": "#christmas", "niches": ["general", "lifestyle"]},
+      {"tag": "#2026recap", "niches": ["recap", "general"]}
+    ],
+    "notes": "Shorts ranks mainly on retention/rewatch, not tags. Use 3-5 tags max; first 3 show above the title. Put the keyword the viewer would search in the title."
+  }
+}
