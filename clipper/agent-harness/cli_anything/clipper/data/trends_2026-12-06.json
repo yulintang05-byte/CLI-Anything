@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-06",
+  "valid_until": "2026-12-13",
+  "notes": "Snapshot from public trend charts (TokChart US/worldwide 3-5 Dec, Revid 5 Dec, Virlo, NewEngen, Tikaccss). Charts disagree (Revid counts posts in a sample, TokChart tracks growth); re-verify in TikTok Creative Center before posting. Use sounds only from in-app libraries.",
+  "sources": [
+    "https://tokchart.com/tiktok-trending-sounds/united-states",
+    "https://tokchart.com/tiktok-trending-hashtags",
+    "https://www.revid.ai/viral-tiktok-songs",
+    "https://www.revid.ai/tiktok-trending-hashtags",
+    "https://virlo.ai/trends/2026-12",
+    "https://newengen.com/insights/tiktok-trends/",
+    "https://tikaccss.com/blog/tiktok-viral-trends-december-2026",
+    "https://www.yahoo.com/entertainment/articles/youtube-reveals-biggest-internet-trends-140000092.html"
+  ],
+  "sounds": [
+    {
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "platform": "tiktok",
+      "momentum": "rising",
+      "fit": [
+        "holiday",
+        "christmas",
+        "lifestyle",
+        "memes"
+      ]
+    },
+    {
+      "title": "Rockin' Around The Christmas Tree",
+      "artist": "Brenda Lee",
+      "platform": "tiktok",
+      "momentum": "rising",
+      "fit": [
+        "holiday",
+        "christmas",
+        "family",
+        "pets"
+      ]
+    },
+    {
+      "title": "Kanye thanksgiving to christmas",
+      "artist": "j mac",
+      "platform": "tiktok",
+      "momentum": "rising",
+      "fit": [
+        "holiday",
+        "memes",
+        "transitions"
+      ]
+    },
+    {
+      "title": "Boom Clap",
+      "artist": "Charli XCX",
+      "platform": "tiktok",
+      "momentum": "peaking",
+      "fit": [
+        "nostalgia",
+        "fashion",
+        "transitions",
+        "edits"
+      ]
+    },
+    {
+      "title": "Whatcha Say",
+      "artist": "Jason Derulo",
+      "platform": "tiktok",
+      "momentum": "peaking",
+      "fit": [
+        "nostalgia",
+        "memes",
+        "comedy"
+      ]
+    },
+    {
+      "title": "My Moon My Man (cover)",
+      "artist": "Finneas",
+      "platform": "tiktok",
+      "momentum": "peaking",
+      "fit": [
+        "aesthetic",
+        "couples",
+        "quotes",
+        "edits"
+      ]
+    },
+    {
+      "title": "Gonna Make You Sweat (Everybody Dance Now)",
+      "artist": "C+C Music Factory",
+      "platform": "tiktok",
+      "momentum": "declining",
+      "fit": [
+        "fitness",
+        "memes",
+        "fails",
+        "sports"
+      ]
+    },
+    {
+      "title": "Kung Fu Fighting",
+      "artist": "Carl Douglas",
+      "platform": "tiktok",
+      "momentum": "rising",
+      "fit": [
+        "comedy",
+        "challenges",
+        "fails"
+      ]
+    },
+    {
+      "title": "Famous (I'm the One)",
+      "artist": "various",
+      "platform": "tiktok",
+      "momentum": "rising",
+      "fit": [
+        "nostalgia",
+        "family",
+        "comedy"
+      ]
+    },
+    {
+      "title": "misery.",
+      "artist": "pupsies",
+      "platform": "shorts",
+      "momentum": "peaking",
+      "fit": [
+        "edits",
+        "memes",
+        "gaming"
+      ]
+    },
+    {
+      "title": "NO BATIDÃO",
+      "artist": "ZXKAI & slxughter",
+      "platform": "shorts",
+      "momentum": "peaking",
+      "fit": [
+        "gaming",
+        "sports",
+        "edits",
+        "motivation"
+      ]
+    },
+    {
+      "title": "A Charlie Brown Thanksgiving",
+      "artist": "Holiday Music & Sounds",
+      "platform": "tiktok",
+      "momentum": "declining",
+      "fit": [
+        "holiday",
+        "wholesome",
+        "pets"
+      ]
+    }
+  ],
+  "hashtags": {
+    "evergreen": [
+      "#fyp",
+      "#viral",
+      "#shorts"
+    ],
+    "seasonal": [
+      "#christmas",
+      "#vlogmas",
+      "#pinkchristmas",
+      "#giftideas",
+      "#christmasdecor",
+      "#holidayseason",
+      "#spotifywrapped"
+    ],
+    "rising": [
+      "#spotifywrapped",
+      "#wrapped",
+      "#vlogmas",
+      "#booktok",
+      "#pinkchristmas",
+      "#freefirexben10",
+      "#breakingnews",
+      "#gta6",
+      "#2026isthenew2016"
+    ],
+    "by_niche": {
+      "gaming": [
+        "#gaming",
+        "#gta6",
+        "#freefirexben10",
+        "#gamingclips",
+        "#streamhighlights"
+      ],
+      "sports": [
+        "#nba",
+        "#nfl",
+        "#sportsfails",
+        "#highlights"
+      ],
+      "finance": [
+        "#investing",
+        "#personalfinance",
+        "#moneytok",
+        "#stocks",
+        "#nvidia"
+      ],
+      "tech": [
+        "#chatgpt",
+        "#ai",
+        "#tech",
+        "#nvidia"
+      ],
+      "comedy": [
+        "#skit",
+        "#meme",
+        "#friendgroup",
+        "#pov",
+        "#relatable"
+      ],
+      "anime": [
+        "#onepunchman",
+        "#anime",
+        "#animeedit"
+      ],
+      "motivation": [
+        "#motivation",
+        "#mindset",
+        "#discipline",
+        "#quotes"
+      ],
+      "holiday": [
+        "#christmas",
+        "#vlogmas",
+        "#pinkchristmas",
+        "#giftideas",
+        "#christmasdecor"
+      ],
+      "nostalgia": [
+        "#2026isthenew2016",
+        "#2016",
+        "#throwback"
+      ],
+      "pets": [
+        "#pets",
+        "#dogsoftiktok",
+        "#catsoftiktok",
+        "#funnypets"
+      ],
+      "music": [
+        "#spotifywrapped",
+        "#wrapped",
+        "#music",
+        "#newmusic"
+      ],
+      "books": [
+        "#booktok",
+        "#bookrecommendations",
+        "#readingwrapped"
+      ],
+      "news": [
+        "#breakingnews",
+        "#news",
+        "#explained"
+      ]
+    }
+  },
+  "formats": [
+    {
+      "name": "Wrapped recap / 'my 2026 in 10 clips'",
+      "platforms": [
+        "tiktok",
+        "shorts",
+        "reels"
+      ],
+      "how": "Year-in-review carousel or fast montage in Spotify Wrapped style; theme pages do 'top 10 posts of 2026'. Peaks first 2 weeks of Dec.",
+      "niches": [
+        "music",
+        "books",
+        "gaming",
+        "sports",
+        "comedy"
+      ]
+    },
+    {
+      "name": "Kung Fu Fighting bottle stack",
+      "platforms": [
+        "tiktok",
+        "shorts"
+      ],
+      "how": "Stack bottles/objects to the beat, final hit knocks it down; 10-15s; great fail/twist format.",
+      "niches": [
+        "comedy",
+        "fails",
+        "pets"
+      ]
+    },
+    {
+      "name": "'Tries to act nonchalant' sibling throwback",
+      "platforms": [
+        "tiktok",
+        "reels"
+      ],
+      "how": "Old family photo/video of someone acting cool, set to Famous (I'm the One).",
+      "niches": [
+        "nostalgia",
+        "comedy",
+        "family"
+      ]
+    },
+    {
+      "name": "My Moon My Man couple / character montage",
+      "platforms": [
+        "tiktok",
+        "reels",
+        "shorts"
+      ],
+      "how": "Slow-to-fast montage of a pair (couple, duo characters, athlete + coach). 4.5M+ views on top examples.",
+      "niches": [
+        "edits",
+        "anime",
+        "sports",
+        "couples"
+      ]
+    },
+    {
+      "name": "Pinksmas / cozy vlogmas",
+      "platforms": [
+        "tiktok",
+        "reels",
+        "shorts"
+      ],
+      "how": "DIY decor, cozy night routines, pink tree setups; daily vlogmas series builds habit viewing.",
+      "niches": [
+        "holiday",
+        "lifestyle"
+      ]
+    },
+    {
+      "name": "Holiday gift guide (last-shipping-day push)",
+      "platforms": [
+        "tiktok",
+        "reels",
+        "shorts"
+      ],
+      "how": "3-5 products with price on screen + affiliate/TikTok Shop tag; add 'order by' urgency through ~Dec 18.",
+      "niches": [
+        "holiday",
+        "tech",
+        "books",
+        "lifestyle"
+      ]
+    },
+    {
+      "name": "Non-verbal Short",
+      "platforms": [
+        "shorts",
+        "tiktok"
+      ],
+      "how": "No talking: gestures, text, sound. Travels globally and is easy for faceless theme pages.",
+      "niches": [
+        "comedy",
+        "pets",
+        "edits"
+      ]
+    },
+    {
+      "name": "Rank-the-top-moments countdown",
+      "platforms": [
+        "shorts",
+        "tiktok"
+      ],
+      "how": "#5 to #1 with on-screen number; pair with year-end 'best of 2026'.",
+      "niches": [
+        "gaming",
+        "sports",
+        "anime"
+      ]
+    }
+  ],
+  "platform_rules": {
+    "tiktok": {
+      "hashtags_max": 5,
+      "caption_chars": 150,
+      "ideal_seconds": [
+        15,
+        45
+      ],
+      "notes": "3-5 tags: 1 broad + 2 niche + 1-2 trending. Use sound from in-app library; add on-screen keyword text (search indexes it)."
+    },
+    "shorts": {
+      "hashtags_max": 3,
+      "caption_chars": 100,
+      "ideal_seconds": [
+        20,
+        58
+      ],
+      "notes": "First 3 hashtags show above title. Captions, on-screen text and transcript are indexed; put keyword in title. Avg view duration ~16s: hook in first 2s, 15-30s for most niches."
+    },
+    "reels": {
+      "hashtags_max": 5,
+      "caption_chars": 125,
+      "ideal_seconds": [
+        7,
+        30
+      ],
+      "notes": "Keyword-rich caption beats hashtag stuffing; use trending audio from Reels library."
+    }
+  }
+}

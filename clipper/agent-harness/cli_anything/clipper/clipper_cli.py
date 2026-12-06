@@ -19,6 +19,7 @@ from cli_anything.clipper.core import project as proj_mod
 from cli_anything.clipper.core import clips as clips_mod
 from cli_anything.clipper.core import filters as filters_mod
 from cli_anything.clipper.core import export as export_mod
+from cli_anything.clipper.core import trends as trends_mod
 from cli_anything.clipper.utils.time import parse_timecode, format_duration
 
 # ── Global state ──────────────────────────────────────────────────────────────
@@ -55,6 +56,8 @@ def _print_dict(d: dict, indent: int = 2) -> None:
         if isinstance(v, dict):
             click.echo(f"{pad}{k}:")
             _print_dict(v, indent + 2)
+        elif isinstance(v, list) and v and all(isinstance(i, (str, int, float)) for i in v):
+            click.echo(f"{pad}{k}: " + ", ".join(str(i) for i in v))
         elif isinstance(v, list):
             click.echo(f"{pad}{k}: [{len(v)} items]")
         else:
@@ -577,6 +580,46 @@ def export_preset_info(preset_name: str) -> None:
     """Show full details for an export preset."""
     result = export_mod.preset_info(preset_name)
     output(result, f"Preset: {preset_name}")
+
+
+# ── trends group ──────────────────────────────────────────────────────────────
+
+@cli.group()
+def trends():
+    """Trend packs: viral sounds, hashtags and formats per platform."""
+    pass
+
+
+@trends.command("show")
+@click.option("--pack", "pack_path", default=None, help="Trend pack JSON (default: newest)")
+@handle_error
+def trends_show(pack_path: Optional[str]) -> None:
+    """Show the active trend pack summary."""
+    pack = trends_mod.load_pack(pack_path)
+    output({
+        "date": pack["date"],
+        "valid_until": pack.get("valid_until"),
+        "stale": trends_mod.is_stale(pack),
+        "sounds": [f"{s['title']} — {s['artist']}" for s in pack["sounds"]],
+        "rising_hashtags": pack["hashtags"].get("rising", []),
+        "seasonal_hashtags": pack["hashtags"].get("seasonal", []),
+        "niches": trends_mod.niches(pack),
+        "formats": [f["name"] for f in pack["formats"]],
+    }, f"Trend pack {pack['date']}")
+
+
+@trends.command("kit")
+@click.option("--platform", type=click.Choice(trends_mod.PLATFORMS), required=True)
+@click.option("--niche", default=None, help="Niche (see 'trends show')")
+@click.option("--hook", default="", help="Hook line to build a caption from")
+@click.option("--cta", default="Follow for more", show_default=True)
+@click.option("--pack", "pack_path", default=None, help="Trend pack JSON (default: newest)")
+@handle_error
+def trends_kit(platform: str, niche: Optional[str], hook: str, cta: str,
+               pack_path: Optional[str]) -> None:
+    """Build a posting kit (hashtags, sounds, formats, caption) for a clip."""
+    pack = trends_mod.load_pack(pack_path)
+    output(trends_mod.kit(pack, platform, niche, hook, cta), f"{platform} kit")
 
 
 # ── session group ─────────────────────────────────────────────────────────────
