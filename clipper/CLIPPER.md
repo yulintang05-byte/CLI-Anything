@@ -106,7 +106,7 @@ ffmpeg -f lavfi -i "color=c=blue:size=1920x1080:rate=30" \
 
 ## Trends (viral sounds, hashtags, formats)
 
-Dated trend packs live in `agent-harness/cli_anything/clipper/data/trends_YYYY-MM-DD.json`; the newest pack is used by default. Human-readable reports and the theme-page playbook are in `trends/`.
+Dated trend packs live in `agent-harness/cli_anything/clipper/data/trends_YYYY-MM-DD.json`; the newest pack is used by default. Human-readable weekly briefs are in `clipper/trends/`.
 
 ```bash
 clipper trends show                                   # active pack summary + stale flag
