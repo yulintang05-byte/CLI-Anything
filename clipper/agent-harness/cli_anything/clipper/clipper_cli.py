@@ -19,6 +19,7 @@ from cli_anything.clipper.core import project as proj_mod
 from cli_anything.clipper.core import clips as clips_mod
 from cli_anything.clipper.core import filters as filters_mod
 from cli_anything.clipper.core import export as export_mod
+from cli_anything.clipper.core import trends as trends_mod
 from cli_anything.clipper.utils.time import parse_timecode, format_duration
 
 # ── Global state ──────────────────────────────────────────────────────────────
@@ -627,6 +628,75 @@ def session_history() -> None:
     sess = get_session()
     result = sess.list_history()
     output(result, f"History ({len(result)} entries):")
+
+
+# ── Trends ────────────────────────────────────────────────────────────────────
+
+@cli.group()
+@click.option("--snapshot", "snapshot_path", default=None, help="Path to a trends snapshot JSON")
+@click.pass_context
+def trends(ctx: click.Context, snapshot_path: Optional[str]):
+    """Trending hashtags, sounds and formats for TikTok / YouTube Shorts."""
+    ctx.ensure_object(dict)
+    ctx.obj["snapshot_path"] = snapshot_path
+
+
+def _snap(ctx: click.Context) -> dict:
+    snap = trends_mod.load_snapshot((ctx.obj or {}).get("snapshot_path"))
+    age = trends_mod.snapshot_age_days(snap)
+    if age > trends_mod.STALE_AFTER_DAYS and not _json_output:
+        click.echo(f"Warning: trend snapshot is {age} days old — refresh it.", err=True)
+    return snap
+
+
+@trends.command("hashtags")
+@click.option("--platform", type=click.Choice(trends_mod.PLATFORMS), default="tiktok", show_default=True)
+@click.option("--niche", default=None, help="Filter to a niche (e.g. gaming, music, recap)")
+@click.pass_context
+@handle_error
+def trends_hashtags(ctx, platform: str, niche: Optional[str]) -> None:
+    """List trending hashtags."""
+    snap = _snap(ctx)
+    output(trends_mod.list_hashtags(snap, platform, niche), f"Trending {platform} hashtags ({snap['snapshot_date']}):")
+
+
+@trends.command("sounds")
+@click.pass_context
+@handle_error
+def trends_sounds(ctx) -> None:
+    """List trending TikTok sounds."""
+    snap = _snap(ctx)
+    output(trends_mod.list_sounds(snap), f"Trending sounds ({snap['snapshot_date']}):")
+
+
+@trends.command("formats")
+@click.option("--niche", default=None)
+@click.pass_context
+@handle_error
+def trends_formats(ctx, niche: Optional[str]) -> None:
+    """List trending video formats."""
+    snap = _snap(ctx)
+    output(trends_mod.list_formats(snap, niche), f"Trending formats ({snap['snapshot_date']}):")
+
+
+@trends.command("pack")
+@click.option("--platform", type=click.Choice(trends_mod.PLATFORMS + ("all",)), default="all", show_default=True)
+@click.option("--topic", required=True, help="Clip caption / hook text")
+@click.option("--niche", default=None, help="Account niche (gaming, music, sports, ...)")
+@click.option("--tag", "niche_tags", multiple=True, help="Evergreen niche tag to always include (repeatable)")
+@click.option("--cta", default=None, help="Call to action, e.g. 'link in bio'")
+@click.pass_context
+@handle_error
+def trends_pack(ctx, platform, topic, niche, niche_tags, cta) -> None:
+    """Build an optimized caption + hashtag pack for a clip."""
+    snap = _snap(ctx)
+    plats = trends_mod.PLATFORMS if platform == "all" else (platform,)
+    packs = [trends_mod.build_pack(snap, p, topic, niche, list(niche_tags), cta) for p in plats]
+    if _json_output:
+        output(packs)
+    else:
+        for p in packs:
+            output(p, f"[{p['platform']}]")
 
 
 # ── REPL ──────────────────────────────────────────────────────────────────────
